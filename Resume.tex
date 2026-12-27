@@ -16,7 +16,7 @@
 
 % Custom Commands
 \newcommand{\underlinedLink}[2]{
-    {\underline{\large \href{#1}{#2}}}
+    {\underline{\href{#1}{#2}}}
 }
 
 \newcommand{\itemInTable}[1]{
@@ -36,42 +36,34 @@
 % Title section
 \begin{spacing}{1.4}
     \begin{center}
-        {\bf\Huge Arnav Revankar} \\
-        {\large Senior Computer Engineer @ NJIT} \\
-        \underlinedLink{https://github.com/avr34}{github.com/avr34} $|$ \underlinedLink{mailto:avr33@njit.edu}{avr33@njit.edu} $|$ \underlinedLink{https://linkedin.com/in/avr33}{linkedin.com/in/avr33}
+        {\bf\huge Arnav Revankar} \\
+        {\large Recent Computer Engineering Grad @ NJIT} \\
+        \underlinedLink{https://github.com/avr34}{github.com/avr34} $|$ \underlinedLink{mailto:avr33@njit.edu}{avr33@njit.edu} $|$ \underlinedLink{https://linkedin.com/in/avr33}{linkedin.com/in/avr33} \\
+		Up-to-date Resume at \underlinedLink{https://github.com/avr34/Resume}{github.com/avr34/Resume}
     \end{center}
 \end{spacing}
-\vspace{-9pt}
+\vspace{-20pt}
 
 % --------------------------SUMMARY--------------------------
 \section{Summary}
     \begin{center}
         \begin{tabular}{p{0.96\textwidth}}
-            Motivated Computer Engineering student with a passion for Embedded Systems. Experienced with STM32, ESP32, and RISC-V hardware/software development. Seeking Spring 2027 full-time roles \\
+			Computer Engineering graduate working across embedded hardware + firmware and system emulation. Experienced with STM32, TI C2000, AVR, PIC, ESP and CH32 platforms, with graduate coursework in VLSI and controls. Interested in EDA tool development and embedded control systems.
         \end{tabular}
     \end{center}
 
 \section{Education}
     \vspace{-5pt}\begin{center}
         \begin{tabular}{p{0.99\textwidth}}
-            {\large \bf New Jersey Institute of Technology} (Sept 2023 - Present) \hfill Cumulative GPA: 3.5 \\
+            {\large \bf New Jersey Institute of Technology} (Sept 2023 - Dec 2026) \hfill Cumulative GPA: 3.43 \\
             BS Computer Engineering \hfill Newark, NJ
         \end{tabular}
     \end{center}
     \vspace{-10pt}\begin{itemize}
-        \item {\bf Coursework:} Circuits and Systems 1 \& 2, Microprocessors, Computer Architecture, Applied Machine Learning, Digital Design, and others.
-		\item {\bf Activities:} IEEE-HKN Inductee, 2026 Hackathon Volunteer, NJIT Solar Car (Hardware + Software Team)
+        \item {\bf Coursework:} Circuits and Systems 1 \& 2, Microprocessors, Computer Architecture, and others.
+		\item {\bf Graduate Coursework:} VLSI Design, Embedded Systems Design, Linear Systems, Digital Signal Processing
+		\item {\bf Activities:} IEEE-HKN Inductee, 2026 Hackathon Volunteer, NJIT Solar Car (High Voltage Chair, Hardware + Software Team), NJIT Formula SAE (Data Acquisition hardware + firmware)
     \end{itemize}
-
-    % \vspace{-15pt}\begin{center}
-    %     \begin{tabular}{p{0.99\textwidth}}
-    %         {\large \bf County College of Morris} (Sept 2022 - May 2023) \hfill Cumulative GPA: 3.83 \\
-    %         Challenger Program for High School Students \hfill Randolph, NJ
-    %     \end{tabular}
-    % \end{center}
-    % \vspace{-10pt}\begin{itemize}
-    %     \item Completed over two semesters as a part-time student.
-    % \end{itemize}
 
 \section{Technical Experience} \vspace{4pt}
     \raggedright\begin{tabular}{lr}
@@ -82,41 +74,17 @@
     \end{tabular}
     \vspace{-10pt}\begin{itemize} 
         \setlength{\itemsep}{-2pt}
-		\item Developing firmware from scratch for a TI C2000 microcontroller, running real time closed loop control algorithms for X-Ray and Cap charger high voltage power supplies.
+		\item Developing firmware for a TI C2000 microcontroller, running real time closed loop control algorithms for X-Ray and Cap charger high voltage power supplies.
 		\item Contributing to next-gen hardware schematic design, to be built around the existing C2000 control card. Consists of mains power rectification, boost conversion with active PFC (via C2000), and more.
 		\item Control algorithms currently driven by analog-to-discrete conversions via Bilinear transform, and 2P2Z controller implementations on the C2000's CLA.
 		\item Working to meet MISRA C standards, and IEC 61000-3-2 for minimizing harmonic distortion.
-    \end{itemize}
-
-%    \raggedright\begin{tabular}{lr}
-%        \parbox[l]{3.65in}{\bf{\large{NJIT Solar Car Member and Contributor}}} &
-%        \parbox[r]{3.65in}{\raggedleft May 2026 - Present} \\
-%        % \parbox[l]{3.65in}{\href{https://www.mathnasium.com/math-centers/chatham}{\underline{Mathnasium}}} &
-%        % \parbox[r]{3.65in}{\raggedleft Chatham, NJ}
-%    \end{tabular}
-%    \vspace{-10pt}\begin{itemize} 
-%        \setlength{\itemsep}{-2pt}
-%		\item Co-developed a \href{https://njit-solar-car.github.io/canio}{\underline{4 layer PCB}} for interfacing the NJIT Solar Car's peripherals (lights, indicators, etc) via the CAN Bus.
-%		\item Co-developing \href{https://njit-solar-car.github.io/ccu-firmware}{\underline{firmware}} for the Solar Car's STM32F413-based central control unit. Utilizing FreeRTOS for multithreading, and the STM HAL for interfacing peripherals.
-%    \end{itemize}
-    
-    \raggedright\begin{tabular}{lr}
-        \parbox[l]{3.65in}{\bf{\large{Software Engineering Intern}}} &
-        \parbox[r]{3.65in}{\raggedleft March 2025 - August 2025} \\
-        \parbox[l]{3.65in}{\href{https://www.mathnasium.com/math-centers/chatham}{\underline{Mathnasium}}} &
-        \parbox[r]{3.65in}{\raggedleft Chatham, NJ}
-    \end{tabular}
-    \vspace{-10pt}\begin{itemize} 
-        \setlength{\itemsep}{-2pt}
-        \item Developed an email-based report generation and delivery software for a Mathnasium tutoring center.
-        \item Currently being used to send 110-150 emails per day, saving 5 centers 30-40 hours a week.
     \end{itemize}
 
 \section{Skills} \vspace{4pt}
     \begin{itemize}
         \setlength{\itemsep}{-2pt}
         \item {\bf Languages:} C, C++, MATLAB, Java, Kotlin, Python, Go, SQL (MySQL), GNU Octave, \LaTeX, Javascript, VHDL
-		\item {\bf Software Tools:} Linux/Unix, KiCAD, FreeCAD, TI CCS \& SysConfig, STM32CubeMX \& IDE, PlatformIO, ESP-IDF, Git, Docker, FreeRTOS, SciPy
+		\item {\bf Software Tools:} Linux/Unix, KiCAD, LTSpice, HSpice, Synopsys Custom Compiler, TI CCS \& SysConfig, STM32CubeMX \& IDE, PlatformIO, ESP-IDF, Git, Docker, FreeRTOS, SciPy
         \item {\bf Build Tools/Debuggers:} Apache Maven, Apache Ant, CMake, Make, MSVC \& GCC, GDB, Valgrind
         \item {\bf Communication Protocols:} UART, I2C, SPI, CAN, USB 2.0, TCP and Socket programming in C/C++ and Go
     \end{itemize}
@@ -126,7 +94,7 @@
         \parbox[l]{3.65in}{{\bf{\large{8-Channel Logic Analyzer}}} \href{https://github.com/ragusauce4357/ECE692-Final-Project}{(\underline{Github})}} &
         \parbox[r]{3.65in}{\raggedleft Feb 2026 - May 2026} \\
     \end{tabular}
-    \begin{itemize} \vspace{-5pt}
+    \begin{itemize} \vspace{-4pt}
         \setlength{\itemsep}{-2pt}
 		\item USB Logic Analyzer built around an STM32F446, (theoretically) capable of sniffing upto 500kHz signals.
         \item DMA data acquisition, and run-length encoded data transmission, to optimize byte usage on USB 2.0 FS.
@@ -134,37 +102,35 @@
     \end{itemize}
 
     \raggedright\begin{tabular}{lr}
-        \parbox[l]{3.65in}{{\bf{\large{BitSum Lecture Summarizer}}} \href{https://github.com/avr34/ECE381-Final}{(\underline{GitHub})}} &
-        \parbox[r]{3.65in}{\raggedleft Oct 2025 - Dec 2025} \\
+        \parbox[l]{3.65in}{{\bf{\large{NJIT Solar Car CAN-IO Board}}} \href{https://github.com/NJIT-Solar-Car/canio}{(\underline{Github})}} &
+        \parbox[r]{3.65in}{\raggedleft May 2026 - July 2026} \\
     \end{tabular}
-    \begin{itemize} \vspace{-5pt}
+    \begin{itemize} \vspace{-4pt}
         \setlength{\itemsep}{-2pt}
-        \item Built a lecture summarizer tool, integrating Microsoft BitNet, OpenAI Whisper, and a custom feedforward network. Runs 2x faster than human comprehension on average.
-        \item Integrated with Docker to ensure reproducibility.
+		\item Designed and built a CAN-interfaced relay switching board, originally designed to switch indicators, headlights, etc.
+		\item Programmed with STM32CubeIDE, and documented via \href{https://njit-solar-car.github.io/canio}{\underline{Github Pages and Doxygen}}.
     \end{itemize}
 
     \raggedright\begin{tabular}{lr}
-        \parbox[l]{3.65in}{{\bf{\large{SolarVision Autonomous Mower}}} \href{https://github.com/SolarVisionMower/SolarVision}{(\underline{Github})}} &
-        \parbox[r]{3.65in}{\raggedleft Sept 2025 - May 2025} \\
+		\parbox[l]{3.65in}{{\bf{\large{Go Graphics Virtual Machine (GGVM)}}} \href{https://github.com/avr34/ggvm}{(\underline{Github})}} &
+        \parbox[r]{3.65in}{\raggedleft May 2026 - Present} \\
     \end{tabular}
-    \begin{itemize} \vspace{-5pt}
+    \begin{itemize} \vspace{-4pt}
         \setlength{\itemsep}{-2pt}
-        \item YOLO and LiDAR-based autonomous lawnmower, engineering capstone project.
-        \item Designed a \href{https://github.com/SolarVisionMower/SolarVision/blob/dev/PCBDesign/Hardware/STM32N6_Board/schematic.pdf}{\underline{custom 6-layer PCB}} for STM32N6 MCU, with external SPI NOR Flash and SDRAM Memory through the FMC.
-        \item Trained a YOLOv8 Segmentation model on a custom dataset, and exported to C for the STM32N6 NPU, with the ST Edge AI Tool Suite.
-        \item LiDAR data acquisition and path planning on an ESP32S3
+		\item Virtual machine wrapping Go's GG library to draw pictures, similar to PostScript.
+		\item Built to deepen my understanding of virtual machines and compilers.
+		\item Now reworking the VM to be Turing-complete, and writing a new compiler with full Pikchr backward compatibility, aiming for PikASM v1.0: git-trackable, programmatic diagramming.
     \end{itemize}
-
-%    \raggedright\begin{tabular}{lr}
-%		\parbox[l]{3.65in}{{\bf{\large{ESP32 2nd Stage Bootloader}}}} & % \href{https://github.com/avr34/ECE381-Final}{(\underline{GitHub})}} &
-%        \parbox[r]{3.65in}{\raggedleft May 2026 - Present} \\
-%    \end{tabular}
-%    \begin{itemize} \vspace{-5pt}
-%        \setlength{\itemsep}{-1pt}
-%        \item Building a toy 2nd stage bootloader for an ESP32S3 microcontroller.
-%		\item Planning on supporting basic peripheral initialization, and OTA firmware updates if possible.
-%		\item Written in C using ESP-IDF HAL library and tooling, as well as Doxygen for code documentation.
-%    \end{itemize}
-
+    
+	\raggedright\begin{tabular}{lr}
+		\parbox[l]{3.65in}{{\bf{\large{VLSI Design - Ripple Carry Adder}}}} &
+        \parbox[r]{3.65in}{\raggedleft Nov 2026 - Dec 2026} \\
+    \end{tabular}
+    \begin{itemize} \vspace{-4pt}
+        \setlength{\itemsep}{-2pt}
+		\item Designed a custom-cell 32-bit SIPO ripple carry adder in Synopsys Custom Compiler.
+		\item Ran transient, DC, and corner simulations (with post-sim PEX outputs) in Synopsys Custom Compiler and HSpice to obtain reasonable propagation delay, setup/hold margins, and dynamic/leakage power at 1.2V, 850MHz.
+		\item Completed layout and passed DRC/LVS sign-off against 90nm design rules.
+    \end{itemize}
 
 \end{document}
